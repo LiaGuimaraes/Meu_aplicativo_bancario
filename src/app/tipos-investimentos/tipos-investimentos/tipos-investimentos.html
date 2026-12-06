@@ -1,0 +1,32 @@
+<div class="bloco">
+  <h1>Conheça nossas opções de Investimentos</h1>
+
+    <main class="container-tipo-investimentos">
+    @for (investimentos of listaDeInvestimentos; track investimentos.id){
+    <mat-card
+       appearance="outlined"
+       role="listitem"
+       tabindex="0"
+       (focus)="anunciar(investimentos.nome)"
+       >
+      <img  mat-card-image [src]="investimentos.imagem" [alt]="investimentos.nome">
+      <mat-card-title>{{ investimentos.nome }}</mat-card-title>
+      <mat-card-header>
+        <mat-card-subtitle>{{ investimentos.descricao }}</mat-card-subtitle>
+      </mat-card-header>
+
+      <mat-card-actions align="end">
+        <button
+  mat-button
+  color="primary"
+  [aria-label]="'Investir em ' + investimentos.nome"
+  (click)="abrirDialog(investimentos)">
+  Para quem?
+</button>
+
+      </mat-card-actions>
+    </mat-card>
+  }
+  </main>
+</div>
+

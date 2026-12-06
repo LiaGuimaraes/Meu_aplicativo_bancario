@@ -1,0 +1,21 @@
+
+
+    <mat-dialog-content class="dialog-conteudo">
+      <p>Este investimento combina com:</p>
+
+      <ul>
+        @for (perfil of data.perfis; track perfil.data) {
+          <li>{{ perfil }}</li>
+        }
+      </ul>
+    </mat-dialog-content>
+
+    <mat-dialog-actions align="end" class="dialog-acoes">
+  <button
+    mat-button
+    color="primary"
+    mat-dialog-close
+    class="btn-fechar"  >
+    Fechar
+  </button>
+</mat-dialog-actions>

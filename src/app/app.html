@@ -1,0 +1,36 @@
+<mat-toolbar class="container">
+  <mat-icon aria-hidden="false" aria-label="Example home icon" fontIcon="home" routerLink="/"></mat-icon>
+
+  <button matIconButton class="example-icon" aria-label="Example icon-button with menu icon">
+  </button>
+
+  <mat-icon class="custom-icon">
+    <img src="x-volume-negativa-54.png" alt="Logo Caixa">
+  </mat-icon>
+
+  <span>Minha Caixa</span>
+
+  <span class="example-spacer"></span>
+
+@if (usuario$ | async; as usuario) {
+    <span>Olá, {{ usuario.nome }}!</span>
+    <button mat-button (click)="sair()">Sair</button>
+  } @else {
+    <a mat-button routerLink="/">Entrar</a>
+  }
+
+
+
+</mat-toolbar>
+<main>
+  <router-outlet></router-outlet>
+</main>
+
+<mat-toolbar class="footer">
+  <div class="footer-content">
+    <span>© 2026 Agora Investimentos</span>
+    <span class="spacer"></span>
+    <a mat-button href="#">Privacidade</a>
+    <a mat-button href="#">Termos</a>
+  </div>
+</mat-toolbar>

@@ -1,0 +1,47 @@
+
+
+<main class="container-box">
+
+  <mat-card class="box" appearance="outlined">
+    <mat-card-header>
+      <mat-card-title>Escolha o seu Perfil de Investidor</mat-card-title>
+      </mat-card-header>
+      <mat-card-content></mat-card-content>
+      <ng-container *ngTemplateOutlet="meuFooter;  context: {rota: '/tipo-perfil'}"></ng-container>
+
+  </mat-card>
+
+
+
+  <mat-card class="box" appearance="outlined">
+    <mat-card-header>
+      <mat-card-title>Tipos de Investimentos</mat-card-title>
+      </mat-card-header>
+      <mat-card-content></mat-card-content>
+      <ng-container  *ngTemplateOutlet="meuFooter; context: {rota: '/tipos-investimentos'}"></ng-container>
+
+
+  </mat-card>
+
+  <mat-card class="box" appearance="outlined">
+    <mat-card-header>
+      <mat-card-title>Faça sua simulação</mat-card-title>
+      </mat-card-header>
+      <mat-card-content></mat-card-content>
+      <ng-container *ngTemplateOutlet="meuFooter; context: {rota: '/simulacao'}"></ng-container>
+      </mat-card>
+
+<ng-template #meuFooter let-link = "rota">
+          <mat-card-footer class="example-card-footer">
+            <mat-chip-set>
+              <button mat-raised-button color="primary" [routerLink]="link">
+              Clique aqui
+           </button>
+            </mat-chip-set>
+        </mat-card-footer>
+        </ng-template>
+
+
+
+    </main>
+

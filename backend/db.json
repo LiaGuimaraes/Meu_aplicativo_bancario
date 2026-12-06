@@ -1,0 +1,252 @@
+{
+  "clientes": [
+    {
+      "nome": "Cleber Augusto ",
+      "sobrenome": "Silveirinha",
+      "dataNascimento": "2001-01-01",
+      "sexo": "masculino",
+      "email": "clebersilveirinha@email.com",
+      "senha": "123456",
+      "confirmacao": "123456",
+      "id": 1
+    },
+    {
+      "nome": "cadastro",
+      "sobrenome": "meu",
+      "dataNascimento": "2026-02-12",
+      "sexo": "outros",
+      "email": "cadastro@email.com",
+      "senha": "114477",
+      "confirmacao": "114477",
+      "id": 2,
+      "perfilId": "1"
+    },
+    {
+      "nome": "LIA ",
+      "sobrenome": "GUIMARAES DOS SANTOS",
+      "dataNascimento": "1979-07-01",
+      "sexo": "feminino",
+      "email": "lia.guimaraes@gmail.com",
+      "senha": "741852",
+      "confirmacao": "741852",
+      "id": 3
+    },
+    {
+      "nome": "Felipe",
+      "sobrenome": "Guimarães dos Santos",
+      "dataNascimento": "2000-11-06",
+      "sexo": "masculino",
+      "email": "felipe@email.com",
+      "senha": "123789",
+      "confirmacao": "123789",
+      "id": 4
+    },
+    {
+      "nome": "Joao Maria",
+      "sobrenome": "Jose",
+      "dataNascimento": "1900-10-01",
+      "estadoNascimento": "AC",
+      "cidadeNascimento": "Acrelândia",
+      "sexo": "masculino",
+      "email": "joao@email.com",
+      "senha": "789456",
+      "confirmacao": "789456",
+      "id": 5,
+      "perfilId": "1"
+    },
+    {
+      "nome": "Carlota Joaquina",
+      "sobrenome": "MAgalhães",
+      "dataNascimento": "2007-05-12",
+      "estadoNascimento": "SC",
+      "cidadeNascimento": "Água Doce",
+      "sexo": "feminino",
+      "email": "carlota@email.com",
+      "senha": "carlota",
+      "confirmacao": "carlota",
+      "id": 6
+    },
+    {
+      "nome": "Cipó",
+      "sobrenome": "Guimarães dos Santos",
+      "email": "cipo@mail.com",
+      "senha": "cipoci",
+      "confirmarSenha": "cipoci",
+      "id": 7
+    },
+    {
+      "nome": "Cipó",
+      "sobrenome": "Guimarães dos Santos",
+      "email": "cipo@mail.com",
+      "senha": "cipoci",
+      "confirmarSenha": "cipoi",
+      "id": 8
+    },
+    {
+      "nome": "Cipó",
+      "sobrenome": "Guimarães dos Santos",
+      "email": "cipo@mail.com",
+      "senha": "cipocipo",
+      "confirmarSenha": "cipocipo",
+      "id": 9
+    },
+    {
+      "nome": "Cipó",
+      "sobrenome": "Guimarães dos Santos",
+      "email": "cipo@mail.com",
+      "senha": "cipocipo",
+      "confirmarSenha": "cipocipo",
+      "id": 10
+    },
+    {
+      "nome": "Pignoli",
+      "sobrenome": "Guimarães dos Santos",
+      "email": "pignoli@mail.com",
+      "senha": "pignoli",
+      "confirmarSenha": "pignoli",
+      "id": 11
+    },
+    {
+      "nome": "Cabral",
+      "sobrenome": "Cabrália",
+      "dataNascimento": "2002-10-10",
+      "estadoNascimento": "RS",
+      "cidadeNascimento": "Aratiba",
+      "sexo": "masculino",
+      "email": "cabral@mail.com",
+      "senha": "123123",
+      "confirmacao": "123123",
+      "id": 12
+    },
+    {
+      "nome": "José",
+      "sobrenome": "Augusto",
+      "dataNascimento": "1991-12-12",
+      "estadoNascimento": "SP",
+      "cidadeNascimento": "Altinópolis",
+      "sexo": "masculino",
+      "email": "joseaugusto@email.com",
+      "senha": "778899",
+      "confirmacao": "778899",
+      "id": 13
+    }
+  ],
+  "perfil": [
+    {
+      "id": "1",
+      "nome": "Conservador",
+      "descricao": "Investidores que priorizam a preservação de seus recursos, evitando correr riscos que possam comprometer seu patrimônio. O investidor com perfil conservador poderá investir em produtos com risco conservador",
+      "imagem": "conservador.png"
+    },
+    {
+      "id": "2",
+      "nome": "Moderado",
+      "descricao": "Investidores que aceitam correr pouco risco em busca de melhor rentabilidade. O investidor com perfil moderado poderá investir em produtos de riscos moderado e conservador",
+      "imagem": "moderado.png"
+    },
+    {
+      "id": "3",
+      "nome": "Arrojado",
+      "descricao": "Investidores que possuem conhecimento do mercado e aceitam exposição a riscos em busca de ganhos adicionais em médio e longo prazos. Este tipo de investidor direciona seus recursos para investimentos de maior volatilidade. O investidor com perfil arrojado poderá investir em produtos de riscos arrojado, moderado e conservador",
+      "imagem": "arrojado.png"
+    },
+    {
+      "id": "4",
+      "nome": "Agressivo",
+      "descricao": "Investidores inclinados a correr riscos visando máxima rentabilidade possível para seus investimentos. Esses investidores não se preocupam com flutuações momentâneas do mercado, pois visualizam compensações em longo prazo. O investidor com perfil agressivo poderá investir todos os produtos de investimento",
+      "imagem": "agressivo.png"
+    }
+  ],
+  "investimentos": [
+    {
+      "id": "1",
+      "nome": "Fundos de Investimento",
+      "descricao": "Um Fundo de Investimento pode ser definido como um condomínio de investidores, onde os recursos investidos por eles são geridos de forma centralizada por um gestor profissional. Dessa forma o investidor conta com a expertise da CAIXA na gestão de seus recursos financeiros, fazendo jus à rentabilidade auferida pelo fundo, na proporção de suas cotas.",
+      "imagem": "fundos-azul.png",
+      "perfis": [
+        "Conservador",
+        "Moderado",
+        "Arrojado",
+        "Agressivo"
+      ],
+      "simulavel": false
+    },
+    {
+      "id": "2",
+      "nome": "Ações",
+      "descricao": "Invista em ações e torne-se sócio de grandes empresas. Pelo Ações Online CAIXA, você pode comprar e vender ações e outros valores mobiliários disponíveis no mercado à vista da B3, pelo Home Broker no Internet Banking.",
+      "imagem": "acoes-azul.png",
+      "perfis": [
+        "Arrojado",
+        "Agressivo"
+      ],
+      "simulavel": false
+    },
+    {
+      "id": "3",
+      "nome": "LCI",
+      "descricao": "A LCI - Letra de Crédito Imobiliário é um investimento de renda fixa emitido pela CAIXA, lastreado na carteira de empréstimos imobiliários com garantia hipoteca ou alienação fiduciária mantidos pela instituição.",
+      "imagem": "LCI-azul.png",
+      "perfis": [
+        "Moderado"
+      ],
+      "simulavel": false
+    },
+    {
+      "id": "4",
+      "nome": "Tesouro Direto",
+      "descricao": "O programa foi criado pela Secretaria do Tesouro Nacional (STN), em parceria com a Companhia Brasileira de Liquidação e Custódia (CBLC), e oferece inúmeras vantagens.​ As operações são realizadas pela internet, no site do Tesouro, e a CAIXA atua como agente de custódia, efetivando o seu cadastramento e habilitação para a aquisição e resgate de títulos.",
+      "imagem": "tesouro-azul.png",
+      "perfis": [
+        "Conservador",
+        "Moderado"
+      ],
+      "simulavel": false
+    },
+    {
+      "id": "5",
+      "nome": "Previdência",
+      "descricao": "É uma forma de investimento em que você contribui com uma quantia em dinheiro por um determinado período e esse valor fica rendendo. Os pagamentos podem ser mensais ou de uma só vez e ainda pode fazer contribuições adicionais sempre que tiver uma grana sobrando. Lembre-se que quanto mais você investir e em maior tempo, mais seu dinheiro cresce.",
+      "imagem": "previdencia-azul.png",
+      "rentabilidade": "0.010995",
+      "perfis": [
+        "Conservador"
+      ],
+      "simulavel": true
+    },
+    {
+      "id": "6",
+      "nome": "Fundos Imobiliários",
+      "descricao": "Receba um aluguel sem ter que comprar um imóvel.",
+      "imagem": "fundos-imob.png",
+      "perfis": [
+        "Conservador",
+        "Moderado"
+      ],
+      "simulavel": false
+    },
+    {
+      "id": "7",
+      "nome": "CDB",
+      "descricao": "Os CDBs são títulos emitidos pelos Bancos para a captação de recursos junto aos clientes, proporcionando-lhes rentabilidade durante um prazo previamente combinado, e segundo determinadas condições definidas no ato da aplicação. O CDB é uma alternativa de investimento tão segura quanto a Poupança, garantida pelo Banco emissor, no caso a Caixa, e pelo Fundo Garantidor de Créditos (FGC).",
+      "imagem": "CDB-azul.png",
+      "rentabilidade": "0.011715",
+      "perfis": [
+        "Conservador",
+        "Moderado"
+      ],
+      "simulavel": true
+    },
+    {
+      "id": "8",
+      "nome": "Poupança",
+      "descricao": "Criada por decreto imperial, a Poupança CAIXA foi o primeiro passo rumo à inclusão financeira no Brasil. Ao longo das gerações, tornou-se um símbolo de confiança e segurança. Poupar com a CAIXA é mais do que guardar dinheiro — é acreditar no futuro, planejar com responsabilidade e cuidar do que realmente importa. É a força da tradição, aliada à praticidade do digital e à confiança de sempre.",
+      "imagem": "poupa-azul.png",
+      "rentabilidade": "0.009488",
+      "perfis": [
+        "Conservador"
+      ],
+      "simulavel": true
+    }
+  ]
+}

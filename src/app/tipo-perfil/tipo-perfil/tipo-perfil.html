@@ -1,0 +1,21 @@
+<div class="bloco">
+  <h1>Escolha o seu perfil</h1>
+
+
+  <main class="container-tipo-perfil">
+    @for (perfil of listaDePerfis; track perfil.id){
+    <mat-card appearance="outlined">
+      <mat-card-header>
+
+        <img mat-card-avatar [src]="perfil.imagem" [alt]="perfil.nome">
+        <mat-card-title>{{ perfil.nome }}</mat-card-title>
+        <mat-card-subtitle>{{ perfil.descricao }}</mat-card-subtitle>
+      </mat-card-header>
+
+      <mat-card-actions align="end">
+       <button mat-button color="primary" (click)="selecionarPerfil(perfil)">Clique aqui</button>
+      </mat-card-actions>
+    </mat-card>
+  }
+  </main>
+</div>

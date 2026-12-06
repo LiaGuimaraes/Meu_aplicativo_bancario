@@ -1,0 +1,74 @@
+<main class="container-box">
+  <mat-card class="box" appearance="outlined">
+    <mat-card-header>
+      <mat-card-title>Login</mat-card-title>
+    </mat-card-header>
+
+    <!-- O FORM COMEÇA AQUI -->
+    <form [formGroup]="loginForm" (ngSubmit)="fazerLogin()">
+
+      <mat-card-content>
+
+        <div class="example-container">
+          <mat-form-field appearance="outline">
+            <mat-label>Insira seu e-mail</mat-label>
+            <input
+              #campoEmail
+              matInput
+              formControlName="email"
+              placeholder="pat@example.com"
+              (blur)="updateErrorMessage()"
+              required
+            />
+            @if (loginForm.get('email')?.invalid && loginForm.get('email')?.touched) {
+              <mat-error>{{ errorMessage() }}</mat-error>
+            }
+          </mat-form-field>
+        </div>
+
+        <div class="example-container">
+          <mat-form-field appearance="outline">
+            <mat-label>Insira sua senha</mat-label>
+            <input
+              matInput
+              formControlName="senha"
+              [type]="hide() ? 'password' : 'text'"
+            />
+            <button
+              matIconButton
+              matSuffix
+              (click)="clickEvent($event)"
+              [attr.aria-label]="'esconder password'"
+              [attr.aria-pressed]="hide()"
+            >
+              <mat-icon>{{ hide() ? 'visibility_off' : 'visibility' }}</mat-icon>
+            </button>
+            @if (loginForm.get('senha')?.invalid && loginForm.get('senha')?.touched) {
+              <mat-error>Senha é obrigatória</mat-error>
+            }
+          </mat-form-field>
+        </div>
+
+      </mat-card-content>
+
+      <mat-card-actions align="end">
+        <button matFlatButton color="primary" type="submit">ENTRAR</button>
+      </mat-card-actions>
+
+    </form>
+    <!-- O FORM TERMINA AQUI -->
+
+    <mat-card-footer class="login-footer">
+      <p>
+        Ainda não é cadastrado?
+        <a routerLink="/cadastro" class="link-cadastro"
+           routerLinkActive="active-page"
+           ariaCurrentWhenActive="page"
+           >
+           Clique aqui
+        </a>
+      </p>
+    </mat-card-footer>
+
+  </mat-card>
+</main>

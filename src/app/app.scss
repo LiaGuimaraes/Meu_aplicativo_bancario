@@ -1,0 +1,64 @@
+.example-spacer {
+  flex: 1 1 auto;
+}
+
+.container{
+  background-color: #0060ad;
+  color: white;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+
+
+}
+mat-icon[fontIcon="home"] {
+  margin-right: 0; /* Ajuste esse valor para aproximar o logo */
+  padding: 1px;
+}
+
+.custom-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 8px; /* Espaço entre o ícone e o texto "Minha Caixa" */
+
+  img {
+    width: 24px;  /* Tamanho padrão de ícone do Material */
+    height: 24px;
+    object-fit: contain;
+  }
+}
+
+.footer-content {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  color: aliceblue;
+
+
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+.footer {
+  background-color: #0060ad;
+  color: white;
+  height: 64px; /* mesma altura */
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+

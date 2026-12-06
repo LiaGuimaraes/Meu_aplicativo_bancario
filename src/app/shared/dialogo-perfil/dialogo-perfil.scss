@@ -1,0 +1,43 @@
+.dialog-titulo {
+  color: #0059a2;
+  font-weight: bold;
+  text-align: center;
+}
+
+.dialog-conteudo {
+  p {
+    color: #0059a2;
+    font-weight: 500;
+    margin-bottom: 10px;
+  }
+
+  ul {
+    padding-left: 20px;
+
+    li {
+      color: #333;
+      margin-bottom: 4px;
+    }
+  }
+}
+
+.dialog-acoes {
+  button[mat-button] {
+    text-transform: none; // se quiser igual ao resto
+    font-weight: 500;
+  }
+}
+.btn-fechar {
+  color: #0059a2;        /* mesma cor do título e do botão */
+  font-weight: 500;      /* mesmo peso do botão do card */
+  text-transform: none;  /* mantém o texto natural */
+}
+
+.dialog-acoes {
+  padding: 10px 16px;
+}
+
+.btn-fechar:focus {
+  outline: 2px solid #0059a2;
+  outline-offset: 3px;
+}

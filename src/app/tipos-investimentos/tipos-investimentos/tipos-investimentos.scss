@@ -1,0 +1,131 @@
+.container-tipo-investimentos {
+  display: grid;
+  /* Cria 2 colunas com o mesmo tamanho (1 fração cada) */
+  grid-template-columns: repeat(2, 1fr);
+  /* Espaço entre os cards */
+  gap: 20px;
+  /* Largura máxima para os cards não ficarem esticados demais em telas gigantes */
+  max-width: 1000px;
+  width: 90%;
+  padding-bottom: 80px;
+}
+
+.bloco{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+h1{
+  color: #0059a2;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+mat-card-title{
+  font-weight: bold;
+  color: #0059a2;
+  padding: 5px;
+}
+
+mat-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: box-shadow 0.3s ease;
+
+  &:focus {
+    outline: 2px solid #0059a2;
+    outline-offset: 3px;
+  }
+
+.container-tipo-investimentos {
+  display: grid;
+  /* Cria colunas automaticamente: mínimo de 280px e máximo de 1 parte do espaço */
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  width: 95%; /* Aumentado levemente para aproveitar melhor a tela */
+  max-width: 1200px; /* Limite maior para telas desktop */
+  margin: 0 auto; /* Centraliza o grid */
+
+}
+
+.bloco {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  padding: 20px 0;
+  overflow-x: hidden; /* Evita qualquer rolagem lateral acidental */
+}
+
+h1 {
+  color: #0059a2;
+  text-align: center;
+  font-size: clamp(1.5rem, 5vw, 2.5rem); /* Fonte que diminui no celular e aumenta no PC */
+}
+
+mat-card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s; /* Efeito suave ao passar o mouse */
+
+  &:hover {
+    transform: translateY(-5px);
+  }
+
+  mat-card-title {
+    font-weight: bold;
+    color: #0059a2;
+    padding: 10px;
+    font-size: 1.1rem;
+  }
+
+  img[mat-card-image] {
+    object-fit: cover;
+    width: 100%;
+    /* Substituí altura fixa por proporção para não achatar em telas diferentes */
+    aspect-ratio: 16 / 9;
+    max-height: 140px; /* Garante que a imagem não fique gigante */
+  }
+}
+
+/* Ajuste fino para telas muito pequenas (celulares antigos) */
+@media (max-width: 350px) {
+  .container-tipo-investimentos {
+    grid-template-columns: 1fr; /* Força 1 coluna se a tela for minúscula */
+  }
+}
+  img[mat-card-image] {
+    object-fit: cover; /* Faz a imagem preencher o espaço sem distorcer */
+    height: 100px;     /* Altura fixa para todos os cards ficarem iguais */
+
+  }
+
+  .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+}
+
+/* Ajuste para Celular (1 coluna) */
+@media (max-width: 600px) {
+  .container-tipo-investimentos {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+

@@ -1,0 +1,186 @@
+<main class="container-cadastro">
+  <h1>Cadastro</h1>
+
+  <form [formGroup]="formularioCadastro" (ngSubmit)="aoSubmeter()">
+
+
+    <label for="nome-usuario">Nome: </label>
+    <input
+      [attr.aria-describedby]="
+  formularioCadastro.get('nome')?.touched &&
+  formularioCadastro.get('nome')?.invalid
+    ? 'erro-nome'
+    : null
+"
+       [attr.aria-invalid]="formularioCadastro.get('nome')?.invalid"
+       id="nome-usuario"
+       type="text"
+       placeholder="digite seu nome"
+       formControlName = 'nome'>
+@if (
+  formularioCadastro.get('nome')?.touched &&
+  formularioCadastro.get('nome')?.invalid
+) {
+  <small class="erro" id="erro-nome" aria-live="assertive">Preenchimento obrigatório</small>
+}
+
+    <label for="sobrenome">Sobrenome: </label>
+    <input
+    [attr.aria-invalid]="formularioCadastro.get('sobrenome')?.invalid"
+    [attr.aria-describedby]="
+  formularioCadastro.get('sobrenome')?.touched &&
+  formularioCadastro.get('sobrenome')?.invalid
+    ? 'erro-sobrenome'
+    : null
+"
+    id="sobrenome"
+    type="text"
+    placeholder="digite seu sobrenome"
+    formControlName = 'sobrenome'>
+@if (
+  formularioCadastro.get('sobrenome')?.touched &&
+  formularioCadastro.get('sobrenome')?.invalid
+) {
+  <small class="erro" aria-live="assertive">Preenchimento obrigatório</small>
+}
+
+    <label for="dataNascimento">Data de nascimento: </label>
+    <input
+  [attr.aria-describedby]="
+    formularioCadastro.get('dataNascimento')?.touched &&
+    formularioCadastro.get('dataNascimento')?.invalid
+      ? 'erro-dataNascimento'
+      : null
+  "
+    [attr.aria-invalid]="formularioCadastro.get('dataNascimento')?.invalid"
+    id="dataNascimento" type="date" formControlName = 'dataNascimento'>
+@if (
+  formularioCadastro.get('dataNascimento')?.touched &&
+  formularioCadastro.get('dataNascimento')?.invalid
+) {
+  <small class="erro" id="erro-dataNascimento" aria-live="assertive">Preenchimento obrigatório</small>
+}
+   <div class="linha-campos">
+
+  <div class="campo">
+    <label for="estadoNascimento">Estado de nascimento:</label>
+    <select id="estadoNascimento" formControlName="estadoNascimento">
+      <option value="">Selecione...</option>
+     @for (estado of estados; track estado.sigla) {
+  <option [value]="estado.sigla">
+    {{ estado.nome }}
+  </option>
+}
+
+      <!-- Aqui você vai preencher com os estados do IBGE -->
+    </select>
+  </div>
+
+
+<div class="campo">
+    <label for="cidadeNascimento">Cidade de nascimento:</label>
+    <select id="cidadeNascimento" formControlName="cidadeNascimento">
+      <option value="">Selecione...</option>
+      @for(cidade of cidades; track cidade.nome) {
+      <option [value]="cidade.nome">
+    {{ cidade.nome }}
+  </option>
+}
+    </select>
+  </div>
+
+</div>
+<fieldset>
+  <legend>Sexo</legend>
+
+  <label>
+    <input type="radio" value="feminino" formControlName="sexo"> Feminino
+  </label>
+
+  <label>
+    <input type="radio" value="masculino" formControlName="sexo"> Masculino
+  </label>
+
+  <label>
+    <input type="radio" value="outros" formControlName="sexo"> Outros
+  </label>
+</fieldset>
+
+    <label for="email">e-mail: </label>
+    <input
+       [attr.aria-describedby]="
+  formularioCadastro.get('email')?.errors?.['required']
+    ? 'erro-email-required'
+    : formularioCadastro.get('email')?.errors?.['email']
+      ? 'erro-email'
+      : null
+"
+
+       [attr.aria-invalid]="formularioCadastro.get('email')?.invalid"
+       id="email"
+       type="email"
+       placeholder="digite seu e-mail"
+       formControlName = 'email'>
+@if ( formularioCadastro.get('email')?.touched &&
+  formularioCadastro.get('email')?.errors?.['required'] ) {
+  <small class="erro" id="erro-email-required" aria-live="assertive">Preenchimento obrigatório</small> }
+
+@if ( formularioCadastro.get('email')?.touched &&
+ formularioCadastro.get('email')?.errors?.['email'] ) {
+  <small class="erro" id="erro-email" aria-live="assertive">Formato inválido</small> }
+
+
+    <label for="senha">senha: </label>
+    <input
+     [attr.aria-describedby]="
+    formularioCadastro.get('senha')?.errors?.['required']
+      ? 'erro-senha'
+      : formularioCadastro.get('senha')?.errors?.['minlength']
+        ? 'erro-senha-minlength'
+        : null
+  "
+       [attr.aria-invalid]="formularioCadastro.get('senha')?.invalid"
+     id="senha"
+     type="password"
+     placeholder="digite sua senha"
+     formControlName = 'senha'>
+@if ( formularioCadastro.get('senha')?.touched &&
+  formularioCadastro.get('senha')?.errors?.['required'] ) {
+  <small class="erro" id="erro-senha" aria-live="assertive">Preenchimento obrigatório</small> }
+@if ( formularioCadastro.get('senha')?.touched &&
+  formularioCadastro.get('senha')?.errors?.['minlength'] ) {
+  <small class="erro" id="erro-senha-minlength" aria-live="assertive">Mínimo 6 dígitos</small> }
+
+
+
+    <label for="confirmacao">confirmação de senha: </label>
+    <input
+     [attr.aria-describedby]="
+  formularioCadastro.get('confirmacao')?.touched &&
+  formularioCadastro.get('confirmacao')?.invalid
+    ? 'erro-confirmacao'
+    : null
+"
+     [attr.aria-invalid]="formularioCadastro.get('confirmacao')?.invalid"
+     id="confirmacao"
+     type="password"
+     placeholder="confirme sua senha"
+     formControlName = 'confirmacao'>
+
+@if (
+  formularioCadastro.get('confirmacao')?.touched &&
+  formularioCadastro.get('confirmacao')?.value &&
+  formularioCadastro.errors?.['senhasDiferentes']
+) {
+  <small class="erro" id="erro-confirmacao"  aria-live="assertive">As senhas não coincidem</small>
+}
+
+  <button
+  type="submit"
+  [attr.aria-disabled]="formularioCadastro.invalid"
+  class="btn-concluir">
+  Concluir
+</button>
+  </form>
+
+</main>

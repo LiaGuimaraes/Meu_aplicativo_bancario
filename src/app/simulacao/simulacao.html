@@ -1,0 +1,64 @@
+<main class="container-simulacao">
+
+  <h1>Simulação de Investimento</h1>
+
+  <!-- Dropdown personalizado -->
+  <div class="dropdown-container largura-padrao">
+
+    <label class="dropdown-label">Escolha o tipo de investimento:</label>
+
+    <div class="dropdown-box" (click)="toggleDropdown()">
+      <span>
+        @if (investimentoSelecionado) {
+          {{ investimentoSelecionado.nome }}
+        } @else {
+          Escolha aqui
+        }
+      </span>
+      <span class="seta">▼</span>
+    </div>
+
+    @if (dropdownAberto) {
+      <ul class="dropdown-lista">
+        @for (inv of listaInvestimentos; track inv.id) {
+          <li (click)="selecionarInvestimento(inv)">
+            {{ inv.nome }}
+          </li>
+        }
+      </ul>
+    }
+  </div>
+
+  <!-- Formulário -->
+  <form class="largura-padrao" [formGroup]="formularioSimulacao" (ngSubmit)="simular()">
+
+  <label for="valor">Valor a investir:</label>
+  <div class="input-money">
+  <span class="prefixo">R$</span>
+  <input id="valor" type="text" inputmode="decimal" formControlName="valor">
+</div>
+    <label for="prazo">Prazo (meses):</label>
+    <input id="prazo" type="number" formControlName="prazo">
+
+
+   <button
+  mat-flat-button
+  color="primary"
+  type="submit"
+  [disabled]="formularioSimulacao.invalid">
+  Simular
+</button>
+
+ @if (resultadoFinal !== null) {
+    <div class="resultado">
+      <h2>Resultado da Simulação</h2>
+      <p>Valor final: <strong>R$ {{ resultadoFinal }}</strong></p>
+    </div>
+  }
+
+  </form>
+
+
+
+
+</main>

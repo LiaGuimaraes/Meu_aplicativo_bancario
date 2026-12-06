@@ -1,0 +1,66 @@
+.container-box{
+  background-image: url('/fundo-abstrato-azul.png');
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+
+}
+
+.box {
+  align-items: center;
+  width: 100%;
+  max-width: 400px;
+  padding: 16px;
+  gap: 15px;
+  }
+
+mat-form-field {
+  width: 100%;
+  display: block;
+}
+
+.example-container mat-form-field + mat-form-field {
+  margin-left: 8px;
+}
+
+.example-right-align {
+  text-align: right;
+}
+
+input.example-right-align::-webkit-outer-spin-button,
+input.example-right-align::-webkit-inner-spin-button {
+  display: none;
+}
+
+
+.login-footer {
+  padding: 4px 0;
+  text-align: center;
+  font-size: 14px;
+  border-top: 1px solid #e0e0e0; /* Uma linha sutil para separar */
+}
+
+.link-cadastro {
+  color: #3f51b5; /* Cor padrão primary do Material */
+  text-decoration: none;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.link-cadastro:hover {
+  text-decoration: underline;
+}
+
+:host ::ng-deep .login-footer {
+  padding: 0 !important;
+  margin: 0 !important;
+  border-top: 1px solid #e0e0e0;
+}
+
+
+.erro,
+mat-error {
+  font-size: 0.85rem;
+  line-height: 1.2;
+}

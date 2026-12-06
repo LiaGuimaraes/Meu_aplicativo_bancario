@@ -1,0 +1,41 @@
+.container-tipo-perfil {
+  display: grid;
+  /* EXPLICAÇÃO: Crie colunas de no mínimo 300px,
+     mas se não couber, jogue para baixo (auto-fit) */
+  //grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  /* Cria 2 colunas com o mesmo tamanho (1 fração cada) */
+  //grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: 1fr;
+  /* Espaço entre os cards */
+  gap: 20px;
+  /* Largura máxima para os cards não ficarem esticados demais em telas gigantes */
+  max-width: 1000px;
+  width: 90%;
+
+}
+
+/* Quando a tela for maior que um tablet/celular grande (768px) */
+@media (min-width: 768px) {
+  .container-tipo-perfil {
+    /* Trava em EXATAMENTE 2 colunas, nem mais, nem menos */
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.bloco{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+h1{
+  color: #0059a2;
+}
+
+mat-card-title{
+  font-weight: bold;
+  color: #0059a2;
+}
+
